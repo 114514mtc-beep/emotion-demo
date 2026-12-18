@@ -1,0 +1,6 @@
+[server]
+maxUploadSize = 5
+[browser]
+gatherUsageStats = false
+[client]
+showErrorDetails = "none"
